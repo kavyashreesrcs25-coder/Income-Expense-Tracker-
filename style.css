@@ -1,0 +1,380 @@
+
+/* GLOBAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fb;
+    color: #1e293b;
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 25px 7%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+/* THEME BUTTON */
+
+#theme-toggle {
+    background: white;
+    color: #172554;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* MAIN */
+
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+/* SUMMARY CARDS */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.card p {
+    font-size: 27px;
+    font-weight: bold;
+    margin-top: 12px;
+    color: #2563eb;
+}
+
+/* SECTIONS */
+
+.transaction-form,
+.transactions,
+.chart-section {
+    background: white;
+    padding: 30px;
+    margin-top: 28px;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+h2 {
+    color: #172554;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+
+label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+
+/* GENERAL BUTTONS */
+
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* FILTER BUTTONS */
+
+.filter-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background: #e2e8f0;
+    color: #334155;
+    margin-top: 0;
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* TRANSACTION HISTORY */
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 18px;
+    margin-top: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: white;
+}
+
+.transaction-item h3 {
+    font-size: 16px;
+}
+
+.transaction-item p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.income {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.expense {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.transaction-item button {
+    background: #fee2e2;
+    color: #dc2626;
+    margin: 0;
+    padding: 8px 14px;
+}
+
+.transaction-item button:hover {
+    background: #fecaca;
+}
+
+/* ERROR MESSAGE */
+
+.error-message {
+    color: #dc2626;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* CSV EXPORT */
+
+.export-btn {
+    background: #15803d;
+    margin-top: 25px;
+}
+
+.export-btn:hover {
+    background: #166534;
+}
+
+/* CATEGORY CHART */
+
+.chart-description {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.chart-row {
+    margin: 18px 0;
+}
+
+.chart-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.chart-bar-background {
+    height: 13px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.chart-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #2563eb, #60a5fa);
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+/* FOOTER */
+
+footer {
+    background: #172554;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 22px;
+    margin-top: 45px;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+body.dark-mode .card,
+body.dark-mode .transaction-form,
+body.dark-mode .transactions,
+body.dark-mode .chart-section,
+body.dark-mode .transaction-item {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+body.dark-mode h2,
+body.dark-mode .transaction-item h3 {
+    color: #f1f5f9;
+}
+
+body.dark-mode .card h3,
+body.dark-mode .transaction-item p,
+body.dark-mode .chart-description {
+    color: #cbd5e1;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background: #334155;
+    color: white;
+    border-color: #475569;
+}
+
+body.dark-mode .filter-btn {
+    background: #334155;
+    color: white;
+}
+
+body.dark-mode .filter-btn.active {
+    background: #2563eb;
+}
+
+body.dark-mode .chart-bar-background {
+    background: #475569;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 22px 5%;
+    }
+
+    .header-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        width: 92%;
+        margin: 22px auto;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .transaction-form,
+    .transactions,
+    .chart-section {
+        padding: 20px;
+    }
+
+    .transaction-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .transaction-item button {
+        align-self: flex-start;
+    }
+}
